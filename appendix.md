@@ -12,13 +12,13 @@ I audited the five supplied sources (`plans`, `accounts`, `transactions`, `payou
 
 **Contribution.** Because the supplied data contain no platform-fee field:
 
-**Observed contribution = net transaction revenue − realized trader payouts.**
+**Observed contribution = net transaction revenue − realized customer payouts.**
 
 All contribution figures are therefore **before platform fees**.
 
 ## B. Acquisition cohort
 
-Acquisition is measured at the **customer level** using the first actual purchase and its plan. Economics are aggregated across all of that customer's accounts within a fixed **180-day window** to reduce right-censoring. For Stellar 1-Step 50K, mean 180-day observed contribution is **$726.50** (95% bootstrap CI: **$696.33–$755.07**). CAC scenarios in the memo are historical unit-economics scenarios, not causal media forecasts.
+Acquisition is measured at the **customer level** using the first actual purchase and its plan. Economics are aggregated across all of that customer's accounts within a fixed **180-day window** to reduce right-censoring. For Core 1-Step 50K, mean 180-day observed contribution is **$726.50** (95% bootstrap CI: **$696.33–$755.07**). CAC scenarios in the memo are historical unit-economics scenarios, not causal media forecasts.
 
 ## C. Pricing methodology and break-even hurdle
 
@@ -38,12 +38,12 @@ I compare mature customers whose **first purchase was discounted vs. full price*
 
 | Plan | Avg. same-month contribution delta |
 |---|---:|
-| Stellar 1-Step 50K | **−$242/customer** |
-| Stellar 1-Step 25K | **−$234/customer** |
-| Stellar 2-Step 50K | **−$178/customer** |
-| Stellar Lite 50K | **−$124/customer** |
-| Futures Real 25K | **−$117/customer** |
-| Stellar Lite 25K | **−$74/customer** |
+| Core 1-Step 50K | **−$242/customer** |
+| Core 1-Step 25K | **−$234/customer** |
+| Core 2-Step 50K | **−$178/customer** |
+| Core Lite 50K | **−$124/customer** |
+| Futures 25K | **−$117/customer** |
+| Core Lite 25K | **−$74/customer** |
 
 This is **observational, not causal**: lower contribution may partly reflect the mechanically lower initial purchase price and differences in customer/campaign mix. Therefore deeper discounts should be judged on **incremental 180-day contribution**, not incremental purchases alone.
 

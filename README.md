@@ -5,8 +5,9 @@ business data to evaluate **customer acquisition economics** and
 **pricing / promotion strategy**.
 
 > **Portfolio note:** Organization, assessment, and recruiting
-> references have intentionally been removed. Raw datasets are not
-> included.
+> references have intentionally been removed, and product plan names
+> have been replaced with neutral labels (e.g. "Core 1-Step 50K").
+> Raw datasets are not included.
 
 ## Business Questions
 
@@ -14,6 +15,28 @@ business data to evaluate **customer acquisition economics** and
     and how should campaign performance be measured?
 2.  Which product plans respond meaningfully to discounts, and when does
     additional demand justify the price reduction?
+
+## Headline Findings
+
+-   The strongest acquisition target was the Core 1-Step 50K plan: mean
+    180-day observed contribution of **\$726.50 per customer** (95%
+    bootstrap CI: \$696.33 to \$755.07).
+-   One plan (Instant 25K) had **negative** average 180-day contribution
+    (about −\$921 per customer) and should be excluded from acquisition
+    promotions under current economics.
+-   At a 30% discount, most plans' adjusted promotional response cleared
+    the break-even volume hurdle; Core 1-Step 10K did not (5% observed
+    vs 18% required).
+-   Customers acquired at a discount showed lower 180-day contribution
+    than full-price customers in the same month (for example, −\$242
+    per customer on Core 1-Step 50K). This is observational, not causal.
+-   Data quality issues were found and handled before any KPI was built:
+    218 post-snapshot transactions excluded to prevent leakage, 160 of
+    113,693 transactions (\~0.14%) with no usable monetary value
+    excluded, refunds re-signed, and the payout ledger chosen as the
+    canonical cost source after lifecycle totals failed to reconcile.
+
+See [appendix.md](appendix.md) for method details.
 
 ## Data Sources
 
